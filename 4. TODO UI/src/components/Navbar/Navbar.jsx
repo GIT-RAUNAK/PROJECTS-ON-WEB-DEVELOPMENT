@@ -1,5 +1,5 @@
-import ChallengePill from "./Navbar/ChallengePill"
-import Progress from "./Navbar/Progress"
+import ChallengePill from "./ChallengePill"
+import Progress from "./Progress"
 
 const Navbar = () => {
   return (

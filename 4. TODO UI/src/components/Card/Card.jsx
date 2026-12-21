@@ -1,7 +1,7 @@
 import CardAddTask from "./CardAddTask";
 import CardHeader from "./CardHeader";
 import CardTodoList from "./CardTodoList";
-import TodoProvider from "../context/TodoProvider";
+import TodoProvider from "../../context/TodoProvider";
 
 
 const Card = () => {

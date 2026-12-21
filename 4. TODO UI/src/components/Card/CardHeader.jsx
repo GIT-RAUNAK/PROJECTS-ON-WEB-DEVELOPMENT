@@ -1,4 +1,4 @@
-import { day, date } from "../store/Day-Date"
+import { day, date } from "../../store/Day-Date"
 import { FaCalendarAlt } from "react-icons/fa";
 import { HiDotsVertical } from "react-icons/hi";
 import { FaList } from "react-icons/fa";

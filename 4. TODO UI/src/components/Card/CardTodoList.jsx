@@ -1,6 +1,6 @@
 import { useContext } from "react";
 import CardTodoListPill from "./CardTodoListPill";
-import TodoContext from "../context/TodoContext";
+import TodoContext from "../../context/TodoContext";
 
 const CardTodoList = () => {
 
