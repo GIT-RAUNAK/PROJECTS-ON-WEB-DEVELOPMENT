@@ -1,30 +1,31 @@
-import { useContext } from "react";
+import { useState } from "react";
 import { IoMdAdd } from "react-icons/io";
-import TodoContext from "../../context/TodoContext";
+import AddTaskForm from "./AddTaskForm";
 
-const CardAddTask = ({onAddTask}) => {
+const CardAddTask = () => {
 
-    const {todos, setTodos} = useContext(TodoContext);
+    const [showForm, setShowForm] = useState(false);
 
-    const handleAddTask = () => {
-        const newTask = {
-            id: Date.now(),
-            title: "Breakfast",
-            time: "09:00PM"
-        }
-
-        setTodos([...todos, newTask])
+    const handleForm = () => {
+      setShowForm(true);
     }
 
   return (
-    <button
-      type="button"
-      onClick={handleAddTask}
-      className="inline-flex items-center gap-1 bg-transparent hover:bg-gray-400 text-black font-semibold hover:text-white py-2 px-4 rounded transition-colors duration-200 cursor-pointer"
-    >
-      <IoMdAdd className="text-xl" />
-      ADD TASK
-    </button>
+    <div>
+      {!showForm &&
+        (
+          <button
+            type="button"
+            onClick={handleForm}
+            className="inline-flex items-center gap-1 bg-transparent hover:bg-gray-400 text-black font-semibold hover:text-white py-2 px-4 rounded transition-colors duration-200 cursor-pointer"
+          >
+            <IoMdAdd className="text-xl" />
+            ADD TASK
+          </button>
+        )
+      }
+      {showForm && <AddTaskForm onTaskAdded={() => setShowForm(false)}/>}
+    </div>
   );
 };
 
