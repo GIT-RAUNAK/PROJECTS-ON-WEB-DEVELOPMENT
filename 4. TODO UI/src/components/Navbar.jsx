@@ -3,9 +3,9 @@ import Progress from "./Navbar/Progress"
 
 const Navbar = () => {
   return (
-    <div>
+    <div className="flex flex-row justify-around p-3 m-3">
         <ChallengePill />
-        <Progress />
+        <Progress dayNumber={1}/>
     </div>
   )
 }
