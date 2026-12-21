@@ -1,11 +1,19 @@
+import { useContext } from "react";
 import CardTodoListPill from "./CardTodoListPill";
-import { todoList } from "../store/TodoList";
+import TodoContext from "../context/TodoContext";
+
 const CardTodoList = () => {
+
+    const {todos} = useContext(TodoContext);
     
   return (
     <div>
-        {todoList.map((item)=>
-        (<p key={item.id}><CardTodoListPill title={item.title} time={item.time} /></p>)
+        {todos.map((item)=>
+            (<CardTodoListPill 
+                key={item.id}
+                title={item.title} 
+                time={item.time}
+            />)
         )}
     </div>
   )
